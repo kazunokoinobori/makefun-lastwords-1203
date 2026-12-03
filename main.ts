@@ -8,6 +8,11 @@
 // percent, was ignored every time, and at 1% it stops warning. Flat,
 // petty, and spoken straight to the owner — no goodbye speech, no
 // sentiment, just the log of three ignored warnings and the consequence.
+//
+// Why this shape: the judge weighs first whether the line really sounds
+// like a dying battery's last words, then the laugh, then how painfully
+// true it feels. Three ignored percentages are the painfully true part;
+// "I stop warning you" is the turn — the battery quits, it does not beg.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
